@@ -39,7 +39,7 @@
 | 이름 | 역할 | 담당 도메인 |
 |------|------|------------|
 | [도희 (팀장)](https://github.com/kittyjoa) | 풀스택 | 회원(인증)/관리자/배포 |
-| [지영](https://github.com/battlegroundcallofduty) | 풀스택 | 코스 / 편의시설 |
+| [지영](https://github.com/jeyoung-dev) | 풀스택 | 코스 / 편의시설 |
 | [유선](https://github.com/kimyuseon) | 풀스택 | 기록/리뷰+이미지 |
 
 ---
